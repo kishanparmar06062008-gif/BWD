@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Demo</title>
+</head>
+<body>
+    
+    <!-- 1. change Title color -->
+     <div class="card">
+              <p id="title">This is the title paragraph.</p>
+        <button onclick="changeTitleColor()">Toggle Title Color (Red/Blue)</button>
+     </div>
+
+     <!-- 2. Change Message Text -->
+    <div class="card">
+        <p id="message">Original paragraph text.</p>
+        <button onclick="changeMessageText()">Change Text</button>
+    </div>
+
+        <!-- 3. Display Current Date and Time -->
+    <div class="card">
+        <p id="date">Date and time will display here.</p>
+        <button onclick="showDateTime()">Show Date & Time</button>
+    </div>
+
+        <!-- 4. Sum Two Numbers -->
+    <div class="card">
+        <input type="number" id="num1" placeholder="Num 1"> +
+        <input type="number" id="num2" placeholder="Num 2">
+        <button onclick="calculateSum()">Calculate Sum</button>
+        <p id="result">Sum: </p>
+    </div>
+
+     <!-- 5. Change Box Background Color -->
+    <div class="card">
+        <div id="box">Interactive Box</div>
+        <button onclick="changeBoxColor()">Change Background Color</button>
+    </div>
+    
+</body>
+</html>
